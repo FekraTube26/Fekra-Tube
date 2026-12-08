@@ -1,0 +1,68 @@
+{
+  "title": "سورة الفاتحة",
+  "channel": "فكرة تيوب",
+  "scenes": [
+    {
+      "image": "scene_1",
+      "title": "سورة الفاتحة",
+      "audio": [
+        "fatiha_01_intro.wav",
+        "fatiha_02_v1.wav"
+      ]
+    },
+    {
+      "image": "scene_2",
+      "title": "الآية 2: الحمد ورب العالمين",
+      "audio": [
+        "fatiha_03_v2.wav"
+      ]
+    },
+    {
+      "image": "scene_3",
+      "title": "الآية 3: الرحمة",
+      "audio": [
+        "fatiha_04_v3.wav"
+      ]
+    },
+    {
+      "image": "scene_4",
+      "title": "الآية 4: مالك يوم الدين",
+      "audio": [
+        "fatiha_05_v4.wav"
+      ]
+    },
+    {
+      "image": "scene_5",
+      "title": "الآية 5: العبودية والاستعانة",
+      "audio": [
+        "fatiha_06_v5a.wav",
+        "fatiha_06_v5b.wav"
+      ]
+    },
+    {
+      "image": "scene_6",
+      "title": "الآية 6: طلب الهداية والثبات",
+      "audio": [
+        "fatiha_07_v6a.wav",
+        "fatiha_07_v6b.wav"
+      ]
+    },
+    {
+      "image": "scene_7",
+      "title": "الآية 7: طريق المنعَم عليهم",
+      "audio": [
+        "fatiha_08_v7a.wav",
+        "fatiha_08_v7b.wav"
+      ]
+    },
+    {
+      "image": "scene_1",
+      "title": "فكرة تيوب",
+      "title_end": true,
+      "audio": [
+        "fatiha_09_outroa.wav",
+        "fatiha_10_outrob.wav"
+      ]
+    }
+  ]
+}
