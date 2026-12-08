@@ -1,0 +1,36 @@
+name: Render episode
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: 'Episode name (fatiha)'
+        required: true
+        default: 'fatiha'
+      drive_folder_url:
+        description: 'Public Google Drive folder URL (images + audio)'
+        required: true
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install FFmpeg and Arabic fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-hosny-amiri
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install gdown pillow arabic-reshaper python-bidi
+      - name: Render video
+        env:
+          EPISODE: ${{ inputs.episode }}
+          FOLDER_URL: ${{ inputs.drive_folder_url }}
+        run: python render.py --episode "$EPISODE" --folder-url "$FOLDER_URL"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ inputs.episode }}
+          path: out/*.mp4
+          retention-days: 7
